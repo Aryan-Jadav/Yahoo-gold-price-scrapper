@@ -1,0 +1,14 @@
+# Data files tracked by DVC
+/gold_prices.csv
+
+# DVC local cache
+/dvc_remote/
+.dvc/cache/
+.dvc/tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
